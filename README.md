@@ -1,26 +1,46 @@
-<h1 align="center">Hi 👋, I'm Jeevan George John</h1>
-<h3 align="center">Code. Automate. Innovate. | Vibe Coder | AI Enthusiast</h3>
+# Jeevan George John
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jeevgeo99&label=Profile%20views&color=0e75b6&style=flat" alt="jeevgeo99" /> </p>
+### NHS Infrastructure & Cyber Security | Cloud / Endpoint | Business Continuity
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jeevgeo99" alt="jeevgeo99" /></a> </p>
+London, United Kingdom · Founder & Host @ [jeevan.speaks](https://www.instagram.com/jeevan.speaks) · Toastmasters Area 14 Director
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+I build and protect the systems people depend on — Windows Server, VMware, cloud and endpoint services, cyber security and business continuity in UK healthcare. I also host two podcasts and speak publicly about technology, leadership and real human stories.
 
-- 📫 How to reach me **jeevgeo99@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/jeevan-george-john-b585101a4/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/jeevan-george-john-b585101a4/" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://www.youtube.com/@jeevgeo999" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@jeevgeo999" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/jeevgeo99/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/jeevgeo99/" height="30" width="40" /></a>
-</p>
+## 🎙️ Podcasts
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+- **Life Behind the Curtains** — real stories beyond the title
+- **Code & Ciphers** — tech & cyber, decoded simply
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jeevgeo99&show_icons=true&locale=en&layout=compact" alt="jeevgeo99" /></p>
+Watch: [YouTube @jeevan.speaks](https://www.youtube.com/@jeevan.speaks) · Follow: [Instagram @jeevan.speaks](https://www.instagram.com/jeevan.speaks) · Connect: [LinkedIn](https://www.linkedin.com/in/jeevan-george-john-b585101a4/)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jeevgeo99&show_icons=true&locale=en" alt="jeevgeo99" /></p>
+## 🛠️ Core Skills
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jeevgeo99&" alt="jeevgeo99" /></p>
+**Infrastructure:** Windows Server · VMware · Active Directory · Group Policy · DNS/DHCP · Storage
+**Cloud & Endpoint:** Microsoft 365 · Azure · Intune / Endpoint Management · Device Lifecycle
+**Cyber Security:** Security Operations · Vulnerability Management · Incident Response · Phishing Defence · Firewall / Network Security
+**Continuity:** Business Continuity · EPRR · Disaster Recovery · Backup & Resilience
+**Automation:** Python · PowerShell · Google Apps Script · JavaScript / TypeScript
+
+## ⭐ Featured Projects
+
+- **[DDoS-Mitigator](https://github.com/jeevgeo99/DDoS-Mitigator)** — Python network-security project using Scapy to monitor traffic, identify suspicious activity and block malicious IPs via firewall rules.
+- **[Python Cybersecurity Firewall Simulation](https://github.com/jeevgeo99/Python-Cybersecurity-Project-Firewall-Simulation)** — firewall concepts simulated in Python.
+- **[autocert — Automated Certificates](https://github.com/jeevgeo99/autocert-automatedCertificate)** — Google Apps Script that auto-generates Toastmasters District 91 event certificates from Forms + Slides.
+- **[Event Poster Automation](https://github.com/jeevgeo99/event-poster-automation)** — branded Toastmasters event posters generated automatically from form responses.
+- **[podcast-ops](https://github.com/jeevgeo99/podcast-ops)** — operations tooling for jeevan.speaks podcasts.
+
+## 🎤 Speaking & Leadership
+
+- Toastmasters **Area 14 Director**, District 91
+- VP Public Relations, Guildford Speakers Club
+- Public speaker and podcast host — technology explained simply, stories told honestly
+
+## 📫 Contact
+
+- LinkedIn: [jeevan-george-john](https://www.linkedin.com/in/jeevan-george-john-b585101a4/)
+- YouTube: [@jeevan.speaks](https://www.youtube.com/@jeevan.speaks)
+- Instagram: [@jeevan.speaks](https://www.instagram.com/jeevan.speaks)
+
+> Secure systems. Clear communication. Real stories.
