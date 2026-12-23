@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Jeevan George John — Cloud Security, DevOps, DevSecOps and AI Automation" width="100%" />
+  <img src="assets/banner.svg" alt="Jeevan George John — Endpoint, Cloud, DevSecOps and AI Automation" width="100%" />
 </p>
 
-<h3 align="center">Cloud Security | DevOps | DevSecOps | AI Automation</h3>
+<h3 align="center">Endpoint | Cloud | DevSecOps | AI Automation</h3>
 
 <p align="center">
-  NHS Infrastructure background · London, United Kingdom · Microsoft Azure AZ-802 Passed
+  London, United Kingdom · Microsoft Azure AZ-802 Passed
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/Microsoft%20Azure-AZ--802%20Passed-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure AZ-802 Passed" />
 </p>
 
-I am an infrastructure engineer moving deeper into **cloud security, DevOps and DevSecOps** — building secure, automated systems on Microsoft Azure, with an NHS infrastructure background in Windows Server, VMware, cloud/endpoint services, cyber security and business continuity in UK healthcare.
+I am an infrastructure engineer moving deeper into **cloud security, DevOps and DevSecOps** — building secure, automated systems on Microsoft Azure, with a strong background in Windows Server, VMware, cloud and endpoint services, cyber security and business continuity.
 
 I am enthusiastic about **AI and automation**: I use Muse, my AI agent, to automate workflows, research, content operations and everyday engineering tasks — always with human review, clear approval steps and security first. Secure by design, automated carefully, communicated clearly.
 
@@ -28,7 +28,7 @@ I am enthusiastic about **AI and automation**: I use Muse, my AI agent, to autom
 - **DevOps** — automation, scripting, infrastructure operations, CI/CD thinking, GitHub workflows
 - **DevSecOps** — security built into pipelines and processes, not bolted on after
 - **AI Automation** — AI agents for engineering workflows, research and content operations, with human approval
-- **Infrastructure Foundation** — NHS Windows Server, VMware, Microsoft 365, Intune/endpoint, EPRR/business continuity
+- **Infrastructure Foundation** — Windows Server, VMware, Microsoft 365, Intune/endpoint, EPRR/business continuity
 
 ## 🏅 Certification
 
@@ -79,4 +79,4 @@ Watch: [YouTube @jeevan.speaks](https://www.youtube.com/@jeevan.speaks) · Follo
 - YouTube: [@jeevan.speaks](https://www.youtube.com/@jeevan.speaks)
 - Instagram: [@jeevan.speaks](https://www.instagram.com/jeevan.speaks)
 
-> Cloud security. DevSecOps. AI automation. Secure systems, clear communication.
+> Endpoint. Cloud. DevSecOps. AI automation. Secure systems, clear communication.
